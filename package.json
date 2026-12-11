@@ -1,0 +1,17 @@
+{
+  "name": "swag-labs-smoke-test",
+  "version": "1.0.0",
+  "description": "COMP1307 Buoi 10 - Bo smoke test tu dong Swag Labs voi Playwright (TypeScript) va Page Object Model",
+  "scripts": {
+    "test": "playwright test",
+    "test:chromium": "playwright test --project=chromium",
+    "test:firefox": "playwright test --project=firefox",
+    "test:webkit": "playwright test --project=webkit",
+    "test:problem": "cross-env TEST_USER=problem_user playwright test --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@types/node": "^22.15.0"
+  }
+}
